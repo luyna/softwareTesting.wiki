@@ -21,4 +21,15 @@ It stores all the elements (like ThreadGroup, Timers etc) and their correspondin
 ![](https://www.guru99.com/images/TestPlanJmeter.png)
 
 
+**Load Testing:** Modeling the expected usage by simulating multiple user access the Web services concurrently.
+
+**Stress Testing:** Every web server has a maximum load capacity. When the load goes beyond the limit, the web server starts responding slowly and produce errors. The purpose of the Stress Testing is to find the maximum load the web server can handle.
+
+Before testing the performance of target web application, we should determine-
+* Normal Load: Average number of users visit your website
+* Heavy Load: The maximum number of users visit your website
+* What is your target in this test?
+
+
+
 
